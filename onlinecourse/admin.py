@@ -15,7 +15,6 @@ class LessonInline(admin.StackedInline):
     model = Lesson
     extra = 5
 
-
 # Register your models here.
 class CourseAdmin(admin.ModelAdmin):
     inlines = [LessonInline]
@@ -30,9 +29,7 @@ class QuestionAdmin(admin.ModelAdmin):  # Defines the admin configuration for th
     inlines = [ChoiceInline]  # Displays Choice forms directly inside the Question admin page.
     list_display = ['content']  # Displays the question's content field as a column in the admin list view.
 
-
 # <HINT> Register Question and Choice models here
-
 admin.site.register(Course, CourseAdmin)
 admin.site.register(Lesson, LessonAdmin)
 admin.site.register(Instructor)
